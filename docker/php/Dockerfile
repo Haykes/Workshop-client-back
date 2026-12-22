@@ -59,7 +59,7 @@ COPY ./docker/php/crontab  /var/spool/cron/crontabs/root
 COPY ./ /var/www/app.dev/
 
 # Install composer
-RUN ./docker/php/install-composer.sh
+RUN sh ./docker/php/install-composer.sh
 
 # Expose port 9000 and start php-fpm server
 EXPOSE 9000
