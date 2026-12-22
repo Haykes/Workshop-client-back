@@ -22,6 +22,6 @@ docker compose exec php php bin/console doctrine:migrations:migrate
 docker compose exec php php bin/console app:import-excel public/Import/import_file.xlsx
 ```
 
-Consulter [l’API locale](http://localhost:8075/api). Le Makefile propose également `make phpunit`, `make coverage` et `make phpstan`.
+Consulter les [champs importés](http://localhost:8075/api/fields.jsonld). Sur ce serveur sans interface de connexion, seules les lectures des champs et de leurs options sont ouvertes. Les utilisateurs et les bulletins restent protégés. Le Makefile propose également `make phpunit`, `make coverage` et `make phpstan`.
 
 Projet réalisé dans le cadre du Workshop Client de MyDigitalSchool. Tous droits réservés.
